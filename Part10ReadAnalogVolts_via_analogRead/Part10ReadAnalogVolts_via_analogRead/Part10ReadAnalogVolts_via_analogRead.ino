@@ -4,7 +4,7 @@ void setup() {
    // put your setup code here, to run once:
    Serial.begin(115200);
    Serial.println("setup() called");
-   initAllLEDs();
+   
 }
 
 void wait_for_serial()
